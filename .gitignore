@@ -1,0 +1,16 @@
+# Outputs produced by the tools
+*.jsonl
+timeline.csv
+gkg_done.txt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
